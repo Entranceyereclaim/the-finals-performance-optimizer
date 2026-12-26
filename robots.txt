@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://entranceyereclaim.github.io/the-finals-performance-optimizer/sitemap.xml
